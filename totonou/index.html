@@ -41,9 +41,14 @@ session data are not sent to KiezelPay.</p>
   <li>The watch's clock, used to count the sauna, cold plunge and rest stages and the total time</li>
   <li>Your heart rate, read from the watch's sensor (Sensor permission), shown on the screen during a session, and used
       for the highest heart rate and the heart-rate drop on the result screen</li>
-  <li>Your settings (the time of each stage and the number of sets), kept in the app's own storage on the watch</li>
+  <li>Your settings (the time of each stage and the number of sets), kept in the app's storage on the watch</li>
   <li>A history of your last sessions (up to 20: start time, total time, the time spent in each stage, highest heart rate
-      and heart-rate drop), kept in the app's own storage on the watch. It is shown in Totonou Pro</li>
+      and heart-rate drop), kept in the app's storage on the watch. Both editions keep it (sessions shorter than 10
+      seconds are not kept), but only Totonou Pro shows it (during the trial or after purchase)</li>
+  <li>In Totonou Pro only: the KiezelPay library built into the app also keeps, in the app's storage on the watch, the
+      information it needs for the trial and purchase check (such as the trial and purchase status, the purchase code and
+      an identifier for this watch), so that they are remembered on this watch. The library uses it when it communicates
+      with KiezelPay (see "Network use")</li>
 </ul>
 <p>None of this is sent anywhere by the app's own code.</p>
 
@@ -95,7 +100,7 @@ sharing.</p>
 
 <div lang="ja">
 <h2>要約</h2>
-<p>ととのうは、サウナ・水風呂・休憩の3段階を繰り返すためのタイマーです。アプリ自身は、心拍数を、画面に表示することと、結果の画面に出す最高心拍数と心拍低下を計算することのためだけに、時計の中で読み取ります。
+<p>ととのうは、サウナ・水風呂・外気浴の3段階を繰り返すためのタイマーです。アプリ自身は、心拍数を、画面に表示することと、結果の画面に出す最高心拍数と心拍低下を計算することのためだけに、時計の中で読み取ります。
 アプリ自身のコードには、アクセス解析・広告・トラッキングの仕組みはなく、氏名・メールアドレス・位置情報などの個人情報も集めません。心拍数・セッションの記録・設定の値を、アプリ自身が外部に送ることもありません。ととのうは位置情報を使いません。</p>
 <p>無料版の「ととのう」は、通信を一切使いません。有料版の「ととのう Pro」は、第三者の決済サービス KiezelPay による試用と購入の確認のためだけに通信を使います(下の「通信について」)。心拍数とセッションのデータは KiezelPay には送りません。</p>
 <p>アプリのインストールや更新は、時計とストアの仕組みで行われるもので、アプリが行うものではなく、このポリシーの対象外です。</p>
@@ -103,10 +108,11 @@ sharing.</p>
 <h2>時計の中で読み取り・保持する情報</h2>
 <p>タイマーを動かして画面を描くために、時計の中で次のものを使います。</p>
 <ul>
-  <li>時計の時刻 — サウナ・水風呂・休憩の各段階と合計時間を数えるために使います</li>
+  <li>時計の時刻 — サウナ・水風呂・外気浴の各段階と合計時間を数えるために使います</li>
   <li>心拍数 — 時計のセンサーから読み取り(Sensor の権限)、セッション中の画面表示と、結果の画面の最高心拍数・心拍低下に使います</li>
-  <li>設定(各段階の時間・セット数) — アプリ自身の保存領域に、時計の中だけで保持します</li>
-  <li>直近のセッションの履歴(最大20件。開始時刻・合計時間・各段階に使った時間・最高心拍数・心拍低下) — アプリ自身の保存領域に、時計の中だけで保持します。表示されるのは「ととのう Pro」です</li>
+  <li>設定(各段階の時間・セット数) — この時計のアプリの保存領域に保持します</li>
+  <li>直近のセッションの履歴(最大20件。開始時刻・合計時間・各段階に使った時間・最高心拍数・心拍低下) — この時計のアプリの保存領域に保持します。無料版・Pro のどちらでも保持します(10秒に満たないセッションは残しません)が、表示されるのは「ととのう Pro」(試用中か購入後)だけです</li>
+  <li>「ととのう Pro」だけ — アプリに組み込んだ KiezelPay のライブラリも、試用と購入の確認に使う情報(試用と購入の状態、購入コード、この時計を見分けるための識別子など)を、この時計のアプリの保存領域に保持します(この時計で試用と購入を覚えておくためです。KiezelPay との通信に使われます。下の「通信について」)</li>
 </ul>
 <p>これらを、アプリ自身のコードが外部に送ることはありません。</p>
 
