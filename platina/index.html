@@ -22,7 +22,7 @@
 
 <h1>Platina — Privacy Policy</h1>
 <p class="sub">Watch face <b>Platina</b> (paid, with a free trial) ·
-effective 25 October 2026 · last updated 24 December 2026</p>
+effective 25 October 2026 · last updated 26 December 2026</p>
 
 <h2>Short version</h2>
 <p>Platina reads values such as the time, your heart rate and your steps on the watch, only to
@@ -42,13 +42,17 @@ watch face, and is outside this policy.</p>
   <li>Watch battery level, used for the battery gauge (Moonphase layout) and the watch battery
       data field</li>
   <li>The values you choose for the data fields, from the watch's own data: heart rate, steps,
-      calories, floors climbed, distance, the body energy level (BB) or the notification
-      count</li>
-  <li>Your settings (finish, layout, second hand, data fields, GMT offset), kept in the watch
+      calories, floors climbed, distance, the body energy level (BB), the notification count, the
+      watch's battery level or battery days left, altitude or temperature</li>
+  <li>Your settings (such as finish, layout, second hand, data fields, GMT offset), kept in the watch
       face's own settings on the watch</li>
 </ul>
-<p>The body energy level (BB) is read as the latest value from the watch's sensor history; this
-is the only use of the Sensor History permission. Platina's own code does not write any of these
+<p>The body energy level (BB) and, when the watch does not give the current altitude directly, the
+altitude are read as the latest values from the watch's sensor history. The Sensor History
+permission is used only to read these values for the data fields you choose.
+The temperature comes from the weather data the
+watch already has; Platina does not request weather data itself and does not read the location in it.
+Platina's own code does not write any of these
 values to a file and does not send them anywhere.</p>
 
 <h2>Location</h2>
@@ -79,8 +83,8 @@ tracking or data sharing.</p>
 <ul>
   <li><b>Background</b> and <b>Communications</b>: only for the KiezelPay trial and purchase
       check described above. Platina has no background tasks of its own.</li>
-  <li><b>Sensor History</b>: only to read the latest body energy level (BB) for the data
-      field.</li>
+  <li><b>Sensor History</b>: only to read the latest body energy level (BB) and altitude
+      for the data fields.</li>
 </ul>
 
 <h2>Contact</h2>
@@ -90,7 +94,7 @@ tracking or data sharing.</p>
 
 <h1 lang="ja">Platina — プライバシーポリシー</h1>
 <p class="sub" lang="ja">ウォッチフェイス「Platina」(有料・無料の試用あり) ·
-制定 2026年10月25日 · 最終更新 2026年12月24日</p>
+制定 2026年10月25日 · 最終更新 2026年12月26日</p>
 
 <div lang="ja">
 <h2>要約</h2>
@@ -104,10 +108,11 @@ tracking or data sharing.</p>
 <ul>
   <li>時刻・日付・時計のタイムゾーンの時差 — 針・日付・ムーンフェイズ・GMT 針の表示に使います</li>
   <li>時計のバッテリーの残量 — バッテリー計(ムーンフェイズのレイアウト)と、データ項目「時計のバッテリー」に使います</li>
-  <li>データ項目で選んだ値(時計自身のデータから) — 心拍数・歩数・消費カロリー・上った階数・距離・体のエネルギー残量の指標(BB)・通知の件数</li>
-  <li>表示の設定(仕上げ・レイアウト・秒針・データ項目・GMT 針の時差) — 時計の中のウォッチフェイスの設定として保持します</li>
+  <li>データ項目で選んだ値(時計自身のデータから) — 心拍数・歩数・消費カロリー・上った階数・距離・体のエネルギー残量の指標(BB)・通知の件数・時計のバッテリーの残量や残り日数・標高・気温</li>
+  <li>表示の設定(仕上げ・レイアウト・秒針・データ項目・GMT 針の時差など) — 時計の中のウォッチフェイスの設定として保持します</li>
 </ul>
-<p>体のエネルギー残量の指標(BB)は、時計のセンサーの履歴から最新の値を読み取ります。Sensor History の権限は、この用途だけに使います。
+<p>体のエネルギー残量の指標(BB)と、時計が今の標高を直接返さないときの標高は、時計のセンサーの履歴から最新の値を読み取ります。Sensor History の権限は、選んだデータ項目にこれらの値を表示するためだけに使います。
+気温は、時計がすでに持っている天気のデータから読み取ります。Platina 自身が天気のデータを取りに行くことはなく、そのデータにある位置も読み取りません。
 Platina 自身のコードは、これらの値をファイルに保存せず、外部に送信しません。</p>
 
 <h2>位置について</h2>
@@ -129,7 +134,7 @@ Platina 自身のコードは、心拍数・歩数などの活動のデータや
 <h2>権限</h2>
 <ul>
   <li><b>Background</b> と <b>Communications</b> — 上記の KiezelPay による試用と購入の確認のためだけに使います。Platina 自身のバックグラウンドの処理はありません。</li>
-  <li><b>Sensor History</b> — データ項目に表示する、体のエネルギー残量の指標(BB)の最新の値を読むためだけに使います。</li>
+  <li><b>Sensor History</b> — データ項目に表示する、体のエネルギー残量の指標(BB)と標高の最新の値を読むためだけに使います。</li>
 </ul>
 
 <h2>お問い合わせ</h2>
